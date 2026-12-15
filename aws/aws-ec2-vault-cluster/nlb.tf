@@ -51,7 +51,7 @@ resource "aws_lb_listener" "api_tls" {
   load_balancer_arn = aws_lb.this.arn
   port              = local.vault_api_port
   protocol          = "TLS"
-  ssl_policy        = "ELBSecurityPolicy-TLS13-1-2-Res-2021-06"
+  ssl_policy        = "ELBSecurityPolicy-TLS13-1-2-Res-PQ-2025-09"
   certificate_arn   = local.nlb_certificate_arn
 
   default_action {
